@@ -1,0 +1,15 @@
+// export_dashboard.js
+
+/**
+ * Contenu du dashboard Kibana exporté.
+ * À importer dans Kibana via Stack Management > Saved Objects > Import.
+ */
+
+const kibanaNdjson = `
+{"attributes":{"allowHidden":false,"fieldAttrs":"{}","fieldFormatMap":"{}","fields":"[]","name":"packetbeat-*","runtimeFieldMap":"{}","sourceFilters":"[]","timeFieldName":"@timestamp","title":"packetbeat-*"},"coreMigrationVersion":"8.8.0","created_at":"2025-06-30T22:04:03.355Z","created_by":"u_mGBROF_q5bmFCATbLXAcCwKa0k8JvONAwSruelyKA5E_0","id":"f10b8a0e-5f86-4028-b42d-7decd35ba761","managed":false,"references":[],"type":"index-pattern","typeMigrationVersion":"8.0.0","updated_at":"2025-06-30T22:04:03.355Z","updated_by":"u_mGBROF_q5bmFCATbLXAcCwKa0k8JvONAwSruelyKA5E_0","version":"WzUsNF0="}
+{"attributes":{"controlGroupInput":{"chainingSystem":"HIERARCHICAL","controlStyle":"oneLine","ignoreParentSettingsJSON":"{\\"ignoreFilters\\":false,\\"ignoreQuery\\":false,\\"ignoreTimerange\\":false,\\"ignoreValidations\\":false}","panelsJSON":"{}","showApplySelections":false},"description":"","kibanaSavedObjectMeta":{"searchSourceJSON":"{\\"filter\\":[],\\"query\\":{\\"query\\":\\"\\",\\"language\\":\\"kuery\\"}}"},"optionsJSON":"{\\"useMargins\\":true,\\"syncColors\\":false,\\"syncCursor\\":true,\\"syncTooltips\\":false,\\"hidePanelTitles\\":false}","panelsJSON":"[...]","timeRestore":false,"title":"ELK project","version":3},"coreMigrationVersion":"8.8.0","created_at":"2025-06-30T22:23:21.634Z","created_by":"u_mGBROF_q5bmFCATbLXAcCwKa0k8JvONAwSruelyKA5E_0","id":"1e1a6c01-36a5-40cc-9a7e-2b931bd66907","managed":false,"references":[{"id":"f10b8a0e-5f86-4028-b42d-7decd35ba761","name":"bfa63710-e6be-47a8-bb16-7100a86315d9:indexpattern-datasource-layer-1420e350-a4c5-49f1-a11c-81f73b3ae020","type":"index-pattern"},{"id":"f10b8a0e-5f86-4028-b42d-7decd35ba761","name":"061cce09-2d17-47a2-b1f3-747e34a53f49:indexpattern-datasource-layer-8a8bac80-c454-47e5-b3ea-2e5e13a83251","type":"index-pattern"},{"id":"f10b8a0e-5f86-4028-b42d-7decd35ba761","name":"6b5c3e87-7e8d-4ee1-bd02-f75af3fa753d:indexpattern-datasource-layer-152ddb11-8200-4479-b677-7977201768b5","type":"index-pattern"},{"id":"f10b8a0e-5f86-4028-b42d-7decd35ba761","name":"59c9860a-3e14-40bc-8d01-f17634eb2d16:indexpattern-datasource-layer-dc80f7cf-8e0d-4fb7-a6c3-f2cb161bb9b5","type":"index-pattern"},{"id":"f10b8a0e-5f86-4028-b42d-7decd35ba761","name":"55573ac8-6274-4a47-88b3-89d3a8e744e0:indexpattern-datasource-layer-5da8305d-9e06-419c-a089-ae49a00d7cb5","type":"index-pattern"},{"id":"f10b8a0e-5f86-4028-b42d-7decd35ba761","name":"9596d9a8-bbfe-4fab-9bb8-381a4e9d0958:indexpattern-datasource-layer-df448723-272b-4774-8bf9-e214f2f6127a","type":"index-pattern"}],"type":"dashboard","typeMigrationVersion":"10.2.0","updated_at":"2025-06-30T23:38:17.055Z","updated_by":"u_mGBROF_q5bmFCATbLXAcCwKa0k8JvONAwSruelyKA5E_0","version":"WzMwLDRd"}
+{"excludedObjects":[],"excludedObjectsCount":0,"exportedCount":2,"missingRefCount":0,"missingReferences":[]}
+`;
+
+// Export en module Node.js
+module.exports = kibanaNdjson;
